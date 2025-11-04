@@ -1,0 +1,5 @@
+{
+  "name": "Agentic Story Flow",
+  "description": "An intelligent workflow application that uses an Agentic Refinement Loop where AI reasons, reflects, and iterates to create the best possible story structure for video generation.",
+  "requestFramePermissions": []
+}
